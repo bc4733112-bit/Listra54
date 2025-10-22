@@ -1,0 +1,92 @@
+#EXTM3U
+
+###########################################
+# 🎬 FILMES GRATUITOS
+###########################################
+
+#EXTINF:-1 group-title="Filmes", Pluto TV Filmes
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f32b72a2a3d420007f76e3f/master.m3u8
+
+#EXTINF:-1 group-title="Filmes", Pluto TV Action
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f32b730358b5600076bfa3b/master.m3u8
+
+#EXTINF:-1 group-title="Filmes", Pluto TV Comedy
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f32b734358b5600076bfa3c/master.m3u8
+
+#EXTINF:-1 group-title="Filmes", Pluto TV Drama
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f32b738358b5600076bfa3d/master.m3u8
+
+#EXTINF:-1 group-title="Filmes", Pluto TV Horror
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f32b73c358b5600076bfa3e/master.m3u8
+
+#EXTINF:-1 group-title="Filmes", Pluto TV Sci-Fi
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f32b740358b5600076bfa3f/master.m3u8
+
+#EXTINF:-1 group-title="Filmes", FilmRise Movies
+https://dai.google.com/linear/hls/event/XZ7nVnbtQhK79O8Cfx6Ofg/master.m3u8
+
+#EXTINF:-1 group-title="Filmes", Vix Cine e TV
+https://dai.google.com/linear/hls/event/xh2Wl6a3TkiqkJzH1JxA5g/master.m3u8
+
+#EXTINF:-1 group-title="Filmes", Rakuten TV Free
+https://rakuten-action-br.samsung.wurl.com/manifest/playlist.m3u8
+
+#EXTINF:-1 group-title="Filmes", Filmzie
+https://dai.google.com/linear/hls/event/nL0bQEvTTJq3js1Nde0rhw/master.m3u8
+
+###########################################
+# 💥 SÉRIES GRATUITAS
+###########################################
+
+#EXTINF:-1 group-title="Séries", Pluto TV Séries
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f32b76b358b5600076bfa22/master.m3u8
+
+#EXTINF:-1 group-title="Séries", Pluto TV Reality Shows
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f32b748358b5600076bfa41/master.m3u8
+
+#EXTINF:-1 group-title="Séries", Pluto TV Crime Series
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f32b74c358b5600076bfa42/master.m3u8
+
+#EXTINF:-1 group-title="Séries", Runtime Séries
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01239-runtimebrazilsanla/master_720p.m3u8
+
+#EXTINF:-1 group-title="Séries", FilmRise Series
+https://dai.google.com/linear/hls/event/1DbqNezUSgKZgV-2Z1XhgA/master.m3u8
+
+###########################################
+# 🧸 DESENHOS / INFANTIL
+###########################################
+
+#EXTINF:-1 group-title="Desenhos", Pluto TV Kids
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f32b7b84db2a700074c29c2/master.m3u8
+
+#EXTINF:-1 group-title="Desenhos", Toon Goggles
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6092b2ce0cc5840007f8c4f3/master.m3u8
+
+#EXTINF:-1 group-title="Desenhos", Baby Shark TV
+https://dai.google.com/linear/hls/event/BabySharkTV/master.m3u8
+
+#EXTINF:-1 group-title="Desenhos", Pluto TV Cartoon Network
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f32b750358b5600076bfa43/master.m3u8
+
+#EXTINF:-1 group-title="Desenhos", Pluto TV Anime
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f32b754358b5600076bfa44/master.m3u8
+
+###########################################
+# 🌍 NOTÍCIAS E VARIEDADES
+###########################################
+
+#EXTINF:-1 group-title="Notícias", TV Brasil
+https://tvbrasil-stream.ebc.com.br/hls/live.m3u8
+
+#EXTINF:-1 group-title="Notícias", TV Cultura
+https://streaming.cultura24h.com.br/cultura/smil:cultura.smil/playlist.m3u8
+
+#EXTINF:-1 group-title="Música", Vevo TV
+https://vevo-vevo1-1-br.samsung.wurl.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="Variedades", Pluto TV Food
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f32b758358b5600076bfa45/master.m3u8
+
+#EXTINF:-1 group-title="Variedades", Pluto TV Travel
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f32b75c358b5600076bfa46/master.m3u8
